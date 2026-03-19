@@ -90,3 +90,48 @@ Thu Mar 19 07:31:55 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 082e2d5
+Thu Mar 19 07:50:21 PM UTC 2026: 
+ exercises.c | 20 +++++++++++++++++++-
+ 1 file changed, 19 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:121:21: error: stray ‘\’ in program
+  121 |    while (cadena != \0){
+      |                     ^
+exercises.c:122:18: error: comparison between pointer and integer [-Werror]
+  122 |       if (cadena == '(' || cadena == '{' || cadena == '['){
+      |                  ^~
+exercises.c:122:35: error: comparison between pointer and integer [-Werror]
+  122 |       if (cadena == '(' || cadena == '{' || cadena == '['){
+      |                                   ^~
+exercises.c:122:52: error: comparison between pointer and integer [-Werror]
+  122 |       if (cadena == '(' || cadena == '{' || cadena == '['){
+      |                                                    ^~
+exercises.c:127:23: error: comparison between pointer and integer [-Werror]
+  127 |       else if (cadena == ')' || cadena == '}' || cadena == ']'){
+      |                       ^~
+exercises.c:127:40: error: comparison between pointer and integer [-Werror]
+  127 |       else if (cadena == ')' || cadena == '}' || cadena == ']'){
+      |                                        ^~
+exercises.c:127:57: error: comparison between pointer and integer [-Werror]
+  127 |       else if (cadena == ')' || cadena == '}' || cadena == ']'){
+      |                                                         ^~
+exercises.c:129:31: error: cast from pointer to integer of different size [-Werror=pointer-to-int-cast]
+  129 |          if (strcmp(cadena, *((char)top(apertura)) == 1){
+      |                               ^
+exercises.c:129:29: error: invalid type argument of unary ‘*’ (have ‘int’)
+  129 |          if (strcmp(cadena, *((char)top(apertura)) == 1){
+      |                             ^~~~~~~~~~~~~~~~~~~~~~
+exercises.c:129:57: error: expected ‘)’ before ‘{’ token
+  129 |          if (strcmp(cadena, *((char)top(apertura)) == 1){
+      |             ~                                           ^
+      |                                                         )
+exercises.c:133:7: error: expected expression before ‘}’ token
+  133 |       }
+      |       ^
+exercises.c:138:1: error: control reaches end of non-void function [-Werror=return-type]
+  138 | }
+      | ^
+cc1: all warnings being treated as errors
+8ad1538

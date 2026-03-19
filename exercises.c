@@ -95,7 +95,6 @@ Puedes usar una pila auxiliar.
 
 void copia_pila(Stack* P1, Stack* P2) {
    Stack* aux = create_stack();
-   
    //copiar P1 en aux
    while (top(P1) != NULL){
       push(aux, top(P1));
@@ -107,7 +106,6 @@ void copia_pila(Stack* P1, Stack* P2) {
       push(P2, top(aux));
       pop(aux);
    }
-   
 }
 
 /*
@@ -118,6 +116,24 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   return 0;
+   Stack* apertura = create_stack();
+   char* cad ;
+   while (cadena != \0){
+      if (cadena == '(' || cadena == '{' || cadena == '['){
+         cad = (char*) malloc(sizeof(char));
+         cad = cadena;
+         push(apertura, cad);
+      }
+      else if (cadena == ')' || cadena == '}' || cadena == ']'){
+         if (top(apertura) == NULL) return 0; //pila vacía
+         if (strcmp(cadena, *((char)top(apertura)) == 1){
+            pop(apertura);
+         }
+         else return 0;
+      }
+   }
+   if (top(apertura) == NULL) return 1;
+
+   //return 0; //<- no está balanceado
 }
 
