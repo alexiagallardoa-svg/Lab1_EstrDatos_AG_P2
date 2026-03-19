@@ -128,12 +128,12 @@ int parentesisBalanceados(char *cadena) {
       if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
          printf("abre cadena[i] = %c\n", cadena[i]);
          cad = (char*) malloc(sizeof(char));
-         cad = &cadena[i];
+         *cad = cadena[i];
          printf("abre cad = %c\n", *cad);
          push(apertura, cad);
       } //funciona
          
-      else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
+      /*else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
          printf("cierre cadena[i] = %c\n", cadena[i]);
          printf("top pila = %c", (char)top(apertura));
@@ -142,7 +142,7 @@ int parentesisBalanceados(char *cadena) {
             pop(apertura);
          }
          else return 0;
-      }
+      }*/
       
       i++;
    }
