@@ -140,10 +140,10 @@ int parentesisBalanceados(char *cadena) {
          printf("cierre cadena[i] = %c\n", cadena[i]);
          printf("top pila = %c", *( (char*)top(apertura) ) );
          //&cadena[i] == (char*)top(apertura)
-         /*if ( *cad == (char*)top(apertura) ){
+         if ( *cad == (char*)top(apertura) ){
             printf("borra cadena[i] = %c\n", cadena[i]);
             pop(apertura);
-         }*/
+         }
          else return 0;
       }
       
