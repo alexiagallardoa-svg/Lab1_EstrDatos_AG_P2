@@ -126,7 +126,7 @@ int parentesisBalanceados(char *cadena) {
       }
       else if (*cadena == ')' || *cadena == '}' || *cadena == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
-         if (strcmp(cadena, *((char*)top(apertura)) == 1){
+         if (strcmp(cadena, *((char*)top(apertura)) == true){
             pop(apertura);
          }
          else return 0;

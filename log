@@ -276,3 +276,31 @@ exercises.c:138:1: error: control reaches end of non-void function [-Werror=retu
       | ^
 cc1: all warnings being treated as errors
 eb27d4c
+Thu Mar 19 07:53:38 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:129:56: error: ‘true’ undeclared (first use in this function)
+  129 |          if (strcmp(cadena, *((char*)top(apertura)) == true){
+      |                                                        ^~~~
+exercises.c:8:1: note: ‘true’ is defined in header ‘<stdbool.h>’; this is probably fixable by adding ‘#include <stdbool.h>’
+    7 | #include "stack.h"
+  +++ |+#include <stdbool.h>
+    8 | 
+exercises.c:129:56: note: each undeclared identifier is reported only once for each function it appears in
+  129 |          if (strcmp(cadena, *((char*)top(apertura)) == true){
+      |                                                        ^~~~
+exercises.c:129:61: error: expected ‘)’ before ‘{’ token
+  129 |          if (strcmp(cadena, *((char*)top(apertura)) == true){
+      |             ~                                               ^
+      |                                                             )
+exercises.c:133:7: error: expected expression before ‘}’ token
+  133 |       }
+      |       ^
+exercises.c:138:1: error: control reaches end of non-void function [-Werror=return-type]
+  138 | }
+      | ^
+cc1: all warnings being treated as errors
+291ef2d
