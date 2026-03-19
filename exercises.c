@@ -118,22 +118,22 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 int parentesisBalanceados(char *cadena) {
    Stack* apertura = create_stack();
    char* cad ;
-   
-   while (*cadena != '\0'){
-      if (*cadena == '(' || *cadena == '{' || *cadena == '['){
+   int i = 0;
+   while (cadena[i] != '\0'){
+      if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
          cad = (char*) malloc(sizeof(char));
          cad = cadena;
          push(apertura, cad);
       }
          
-      else if (*cadena == ')' || *cadena == '}' || *cadena == ']'){
+      else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
-         if (strcmp(cadena, (char*)top(apertura) ) == 1){
+         if (strcmp(cadena[i], (char*)top(apertura) ) == 1){
             pop(apertura);
          }
          else return 0;
       }
-      
+      i++;
    }
    if (top(apertura) == NULL) return 1;
    return 1;
