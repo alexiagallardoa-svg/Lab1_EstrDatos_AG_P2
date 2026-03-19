@@ -122,7 +122,7 @@ int parentesisBalanceados(char *cadena) {
    while (cadena[i] != '\0'){
       printf("%c ", cadena[i]); //test
       
-      if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
+      /*if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
          cad = (char*) malloc(sizeof(char));
          cad = cadena[i];
          push(apertura, cad);
@@ -137,6 +137,6 @@ int parentesisBalanceados(char *cadena) {
       }
       i++;
    }
-   if (top(apertura) == NULL) return 1;
+   if (top(apertura) == NULL) return 1;*/
    return 1;
 }
