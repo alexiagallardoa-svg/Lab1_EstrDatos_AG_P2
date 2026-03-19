@@ -622,3 +622,17 @@ exercises.c:133:25: error: comparison between pointer and integer [-Werror]
       |                         ^~
 cc1: all warnings being treated as errors
 5430d0d
+Thu Mar 19 09:45:07 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:127:14: error: assignment to ‘char *’ from ‘char’ makes pointer from integer without a cast [-Wint-conversion]
+  127 |          cad = cadena[i];
+      |              ^
+exercises.c:133:25: error: comparison between pointer and integer [-Werror]
+  133 |          if ( cadena[i] == (char*)top(apertura) ){
+      |                         ^~
+cc1: all warnings being treated as errors
+306a3a9
