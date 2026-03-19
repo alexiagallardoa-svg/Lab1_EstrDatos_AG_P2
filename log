@@ -525,3 +525,13 @@ exercises.c:131:25: error: comparison between pointer and integer [-Werror]
       |                         ^~
 cc1: all warnings being treated as errors
 191ead6
+Thu Mar 19 09:39:25 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:131:15: error: invalid type argument of unary ‘*’ (have ‘int’)
+  131 |          if ( *cadena[i] == (char*)top(apertura) ){
+      |               ^~~~~~~~~~
+ef6fbf7
