@@ -1086,3 +1086,20 @@ exercises.c:140:25: error: comparison between pointer and integer [-Werror]
       |                         ^~
 cc1: all warnings being treated as errors
 05fcf81
+Thu Mar 19 10:09:06 PM UTC 2026: 
+ exercises.c | 9 ++++++---
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:141:30: error: format ‘%c’ expects argument of type ‘int’, but argument 2 has type ‘char *’ [-Werror=format=]
+  141 |          printf("top pila = %c", (char*)top(apertura));
+      |                             ~^   ~~~~~~~~~~~~~~~~~~~~
+      |                              |   |
+      |                              int char *
+      |                             %s
+exercises.c:143:20: error: comparison between pointer and integer [-Werror]
+  143 |          if ( *cad == (char*)top(apertura) ){
+      |                    ^~
+cc1: all warnings being treated as errors
+fd25bfc
