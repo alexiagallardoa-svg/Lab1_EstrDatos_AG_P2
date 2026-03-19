@@ -42,3 +42,23 @@ Thu Mar 19 07:09:26 PM UTC 2026:
  tests:  2|3
 total_score: 30/70
 bc5ede9
+Thu Mar 19 07:12:55 PM UTC 2026: 
+ exercises.c | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:62:14: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   62 |    int num = first(L);
+      |              ^~~~~
+exercises.c:63:15: error: comparison between pointer and integer [-Werror]
+   63 |    while (num != NULL){
+      |               ^~
+exercises.c:64:15: error: invalid type argument of unary ‘*’ (have ‘int’)
+   64 |       suma += *num;
+      |               ^~~~
+exercises.c:65:11: error: assignment to ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   65 |       num = next(L);
+      |           ^
+cc1: all warnings being treated as errors
+d0c7930
