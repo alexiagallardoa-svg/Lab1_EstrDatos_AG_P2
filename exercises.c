@@ -95,12 +95,10 @@ Puedes usar una pila auxiliar.
 
 void copia_pila(Stack* P1, Stack* P2) {
    Stack* aux = create_stack();
-   void* elem;
+   
    //copiar P1 en aux
-   while (P1 != NULL){
-      elem = (void*) malloc(sizeof(void));
-      elem = top(P1);
-      push(aux, elem);
+   while (top(P1) != NULL){
+      push(aux, top(P1));
       pop(P1);
    }
    //copiar elementos de aux en P1 y P2 

@@ -73,3 +73,14 @@ Thu Mar 19 07:28:00 PM UTC 2026:
  1 file changed, 19 insertions(+)
  tests:  0|0
 2d1bdf5
+Thu Mar 19 07:31:44 PM UTC 2026: 
+ exercises.c | 8 +++-----
+ 1 file changed, 3 insertions(+), 5 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:105:10: error: unused variable ‘a’ [-Werror=unused-variable]
+  105 |    void* a;
+      |          ^
+cc1: all warnings being treated as errors
+b007091
