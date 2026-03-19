@@ -102,7 +102,6 @@ void copia_pila(Stack* P1, Stack* P2) {
       pop(P1);
    }
    //copiar elementos de aux en P1 y P2 
-   void* a;
    while (top(aux) != NULL){
       push(P1, top(aux));
       push(P2, top(aux));
