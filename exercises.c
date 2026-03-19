@@ -49,7 +49,6 @@ List* crea_lista() {
       *num = i;
       pushBack(L, num);
    }
-   
    return L;
 }
 
@@ -72,7 +71,13 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
-
+   int* i = first(L);
+   while (i != NULL){
+      if (i == elem){
+         popCurrent(L);
+      }
+      i = next(L);
+   }
 }
 
 /*
