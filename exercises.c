@@ -115,8 +115,8 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 0 en caso contrario.
 */
 
-/*int parentesisBalanceados(char *cadena) {
-   
+int parentesisBalanceados(char *cadena) {
+   /*
    Stack* apertura = create_stack();
    char* cad ;
    while (*cadena != '\0'){
@@ -138,4 +138,6 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
    if (top(apertura) == NULL) return 1;
 
 }*/
+   return 0;
+}
 
