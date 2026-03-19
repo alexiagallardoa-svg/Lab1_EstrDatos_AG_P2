@@ -138,12 +138,12 @@ int parentesisBalanceados(char *cadena) {
       else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
          printf("cierre cadena[i] = %c\n", cadena[i]);
-         printf("top pila = %c", (char*)top(apertura));
+         printf("top pila = %c", *( (char*)top(apertura) ) );
          //&cadena[i] == (char*)top(apertura)
-         if ( *cad == (char*)top(apertura) ){
+         /*if ( *cad == (char*)top(apertura) ){
             printf("borra cadena[i] = %c\n", cadena[i]);
             pop(apertura);
-         }
+         }*/
          else return 0;
       }
       
