@@ -1027,3 +1027,17 @@ exercises.c:139:30: error: format ‘%c’ expects argument of type ‘int’, b
       |                             %s
 cc1: all warnings being treated as errors
 8e37e6a
+Thu Mar 19 10:03:24 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:30: error: format ‘%c’ expects argument of type ‘int’, but argument 2 has type ‘void *’ [-Werror=format=]
+  139 |          printf("top pila = %c", top(apertura));
+      |                             ~^   ~~~~~~~~~~~~~
+      |                              |   |
+      |                              int void *
+      |                             %p
+cc1: all warnings being treated as errors
+c4896e1
