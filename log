@@ -984,3 +984,9 @@ exercises.c:131:16: error: invalid type argument of unary ‘*’ (have ‘int�
   131 |          cad = *cadena[i];
       |                ^~~~~~~~~~
 6a9972a
+Thu Mar 19 09:56:49 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  5|1
+total_score: 50/70
+b57d136
