@@ -122,13 +122,13 @@ int parentesisBalanceados(char *cadena) {
    while (cadena[i] != '\0'){
       if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
          cad = (char*) malloc(sizeof(char));
-         cad = cadena;
+         cad = cadena[i];
          push(apertura, cad);
       }
          
       else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
-         if ( *cadena[i] == (char*)top(apertura) ){
+         if ( cadena[i] == (char*)top(apertura) ){
             pop(apertura);
          }
          else return 0;
