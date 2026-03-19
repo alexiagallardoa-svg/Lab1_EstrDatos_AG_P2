@@ -119,12 +119,12 @@ int parentesisBalanceados(char *cadena) {
    Stack* apertura = create_stack();
    char* cad ;
    while (*cadena != '\0'){
-      if (cadena == '(' || cadena == '{' || cadena == '['){
+      if (*cadena == '(' || *cadena == '{' || *cadena == '['){
          cad = (char*) malloc(sizeof(char));
          cad = cadena;
          push(apertura, cad);
       }
-      else if (cadena == ')' || cadena == '}' || cadena == ']'){
+      else if (*cadena == ')' || *cadena == '}' || *cadena == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
          if (strcmp(cadena, *((char)top(apertura)) == 1){
             pop(apertura);
