@@ -134,9 +134,10 @@ int parentesisBalanceados(char *cadena) {
             pop(apertura);
          }
          else return 0;
-      }
+      }*/
+      
       i++;
    }
-   if (top(apertura) == NULL) return 1;*/
+   if (top(apertura) == NULL) return 1;
    return 1;
 }

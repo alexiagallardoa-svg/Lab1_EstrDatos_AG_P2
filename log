@@ -856,3 +856,14 @@ arraylist.c:37:6: error: ‘pushFront’ defined but not used [-Werror=unused-fu
       |      ^~~~~~~~~
 cc1: all warnings being treated as errors
 270b716
+Thu Mar 19 09:45:55 PM UTC 2026: 
+ exercises.c | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:120:10: error: unused variable ‘cad’ [-Werror=unused-variable]
+  120 |    char* cad ;
+      |          ^~~
+cc1: all warnings being treated as errors
+f6b234b
