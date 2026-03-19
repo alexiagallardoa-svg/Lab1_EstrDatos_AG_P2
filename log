@@ -1069,3 +1069,20 @@ exercises.c:139:34: error: cast from pointer to integer of different size [-Werr
       |                                  ^
 cc1: all warnings being treated as errors
 ec1b585
+Thu Mar 19 10:07:08 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:30: error: format ‘%c’ expects argument of type ‘int’, but argument 2 has type ‘char *’ [-Werror=format=]
+  139 |          printf("top pila = %c", (char*)top(apertura));
+      |                             ~^   ~~~~~~~~~~~~~~~~~~~~
+      |                              |   |
+      |                              int char *
+      |                             %s
+exercises.c:140:25: error: comparison between pointer and integer [-Werror]
+  140 |          if ( cadena[i] == (char*)top(apertura) ){
+      |                         ^~
+cc1: all warnings being treated as errors
+05fcf81
