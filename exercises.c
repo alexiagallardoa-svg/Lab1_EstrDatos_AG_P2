@@ -119,7 +119,7 @@ int parentesisBalanceados(char *cadena) {
    Stack* apertura = create_stack();
    
    int i = 0;
-   char* cad = (char)cadena[i];
+   char* cad = (char*)cadena[i];
    
    while (cadena[i] != '\0'){
       printf("%c ", cadena[i]); //test
