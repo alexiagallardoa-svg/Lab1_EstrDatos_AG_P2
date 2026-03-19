@@ -946,3 +946,14 @@ Thu Mar 19 09:52:57 PM UTC 2026:
  tests:  5|1
 total_score: 50/70
 8c51ed1
+Thu Mar 19 09:54:53 PM UTC 2026: 
+ exercises.c | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:130:10: error: ‘cad’ undeclared (first use in this function)
+  130 |          cad = (char*) malloc(sizeof(char));
+      |          ^~~
+exercises.c:130:10: note: each undeclared identifier is reported only once for each function it appears in
+db4eeae
