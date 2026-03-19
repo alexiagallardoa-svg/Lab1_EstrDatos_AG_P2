@@ -580,3 +580,17 @@ exercises.c:131:25: error: comparison between pointer and integer [-Werror]
       |                         ^~
 cc1: all warnings being treated as errors
 c488d4b
+Thu Mar 19 09:42:32 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:125:16: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  125 |          cad = (char*)cadena[i];
+      |                ^
+exercises.c:131:15: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  131 |          if ( (char*)cadena[i] == (char*)top(apertura) ){
+      |               ^
+cc1: all warnings being treated as errors
+59e8f14
