@@ -131,15 +131,15 @@ int parentesisBalanceados(char *cadena) {
          cad = &cadena[i];
          printf("cad = %c\n", *cad);
          push(apertura, cad);
-      }
+      } //funciona
          
-      /*else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
+      else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){
          if (top(apertura) == NULL) return 0; //pila vacía
          if ( cadena[i] == (char*)top(apertura) ){
             pop(apertura);
          }
          else return 0;
-      }*/
+      }
       
       i++;
    }
