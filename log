@@ -488,3 +488,13 @@ In file included from test.c:3:
   156 | extern int strcmp (const char *__s1, const char *__s2)
       |                    ~~~~~~~~~~~~^~~~
 686bd1a
+Thu Mar 19 08:09:06 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:131:21: error: invalid type argument of unary ‘*’ (have ‘int’)
+  131 |          if (strcmp(*cadena[i], (char*)top(apertura) ) == 1){
+      |                     ^~~~~~~~~~
+a4ef49c
