@@ -117,23 +117,15 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena) {
    Stack* apertura = create_stack();
-   
    int i = 0;
    char* cad ;
-   
    while (cadena[i] != '\0'){
-      //printf("cadena : \n");
-      //printf(" %c \n", cadena[i]); //test : lo lee bien
       cad = (char*) malloc(sizeof(char));
       *cad = cadena[i];
       
       if (cadena[i] == '(' || cadena[i] == '{' || cadena[i] == '['){
-         //printf("abre cadena[i] = %c\n", cadena[i]);
-         //cad = (char*) malloc(sizeof(char));
-         //*cad = cadena[i];
-         //printf("abre cad = %c\n", *cad);
          push(apertura, cad);
-      } //funciona
+      } 
 
       else if (cadena[i] == ')'){
          if ( *( (char*)top(apertura) ) != '(') return 0;
@@ -147,18 +139,6 @@ int parentesisBalanceados(char *cadena) {
          if ( *( (char*)top(apertura) ) != '[') return 0;
          pop(apertura);
       }
-      
-      /*else if (cadena[i] == ')' || cadena[i] == '}' || cadena[i] == ']'){ //hay que comparar ( con ), { con }, [ con ]
-         if (top(apertura) == NULL) return 0; //pila vacía
-         printf("cierre cadena[i] = %c\n", cadena[i]);
-         printf("top pila = %c", *( (char*)top(apertura) ) );
-         //&cadena[i] == (char*)top(apertura)
-         if ( *cad == *( (char*)top(apertura) ) ){
-            printf("borra cadena[i] = %c\n", cadena[i]);
-            pop(apertura);
-         }
-         else return 0;
-      }*/
       
       i++;
    }
